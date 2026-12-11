@@ -279,10 +279,11 @@
 /*********************************************************************************/
 	.two-column {
     display: flex;
-    justify-content: space-between;
+    justify-content: flex-start;
     flex-wrap: wrap;
     text-align: center;
     color: rgba(0,0,0,0.65);
+    gap: 2%;
 	}
 	.two-column .title {
 	    width: 100%;
@@ -297,15 +298,21 @@
 	    font-size: 1.2em;
 	    line-height: 1.8;
 	}
+	.two-column .boxA,
+	.two-column .boxB {
+	    width: 49%;
+	    box-sizing: border-box;
+	    margin-bottom: 2em;
+	}
 
 	@media (max-width: 768px) {
- 	.two-column {
+    .two-column {
         flex-direction: column;
     }
-    .tbox1,
-    .tbox2 {
+    .two-column .boxA,
+    .two-column .boxB {
         width: 100%;
-		margin-bottom: 2em; /* optional spacing */
+        margin-bottom: 2em;
     }
 	}
 
